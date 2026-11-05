@@ -3,7 +3,7 @@
 *******************************************************************************
 
 === 1.0.26 ===
-
+* Updated build scripts and dependencies.
 
 === 1.0.25 ===
 * Reduced latency for IIR filter modes using zero-latency convolver module.
