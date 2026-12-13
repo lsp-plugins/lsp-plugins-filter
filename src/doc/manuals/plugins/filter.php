@@ -3,7 +3,7 @@
 	
 	$m      =   (strpos($PAGE, '_mono') > 0) ? 'm' : 's';
 ?>
-<?php require_once("${DOC_BASE}/manuals/common/filters.php"); ?>
+<?php require_once("{$DOC_BASE}/manuals/common/filters.php"); ?>
 <p>
 	There are some recommendations that could be given about filters:
 </p>
